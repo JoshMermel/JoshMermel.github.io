@@ -9,7 +9,7 @@ name: Josh Mermelstein
 description: Please enjoy my musings
 
 # URL of your avatar or profile pic (you could use your GitHub profile pic)
-avatar: https://avatars0.githubusercontent.com/u/1416467
+avatar: https://avatars.githubusercontent.com/u/1416467
 
 #
 # Flags below are optional
@@ -28,19 +28,15 @@ footer-links:
   rss: I use rss but does anyone else still use it?
   stackoverflow: # your stackoverflow profile, e.g. "users/50476/bart-kiers"
   youtube: user/joshmermel
-  googleplus:
 
 
 # Enter your Disqus shortname (not your username) to enable commenting on posts
 # You can find your shortname on the Settings page of your Disqus account
 disqus:
 
-# Enter your Google Analytics web tracking code (e.g. UA-2110908-2) to activate tracking
-google_analytics:
-
 # Your website URL (e.g. http://barryclark.github.io or http://www.barryclark.co)
 # Used for Sitemap.xml and your RSS feed
-url: http://www.joshmermelstein.com
+url: https://joshmermelstein.com
 
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)
@@ -53,7 +49,6 @@ baseurl: ""
 #
 
 markdown: kramdown
-highlighter: pygments
 permalink: /:title/
 
 # The release of Jekyll Now that you're using
@@ -64,8 +59,12 @@ sass:
   style: :expanded # You might prefer to minify using :compressed
 
 # Use the following plug-ins
-gems:
+plugins:
   - jekyll-sitemap # Create a sitemap using the official Jekyll sitemap gem
+
+# Include dot-directories needed for well-known endpoints (e.g. Joshternet)
+include:
+  - .well-known
 
 # Exclude these files from your production _site
 exclude:
