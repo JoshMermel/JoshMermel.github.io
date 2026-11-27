@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.name }} – {{ site.description }}</title>
   <link rel="icon" type="image/png" href="{{ site.avatar }}" />
@@ -9,6 +9,7 @@
       <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css" />
 
       <link rel="alternate" type="application/rss+xml" title="{{ site.name }} - {{ site.description }}" href="{{ site.baseurl }}/feed.xml" />
+      {% if page.math %}
       <script>
         window.MathJax = {
           tex: {
@@ -44,6 +45,7 @@
         };
       </script>
       <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      {% endif %}
       <!-- Created with Jekyll Now - http://github.com/barryclark/jekyll-now -->
     </head>
 
@@ -51,7 +53,7 @@
       <div class="wrapper-masthead">
         <div class="container">
           <header class="masthead clearfix">
-            <a href="{{ site.baseurl }}/" class="site-avatar"><img src="{{ site.avatar }}" /></a>
+            <a href="{{ site.baseurl }}/" class="site-avatar"><img src="{{ site.avatar }}" alt="{{ site.name }}" /></a>
 
             <div class="site-info">
               <h1 class="site-name"><a href="{{ site.baseurl }}/">{{ site.name }}</a></h1>
@@ -62,7 +64,6 @@
               <a href="{{ site.baseurl }}/">Home</a>
               <a href="{{ site.baseurl }}/blog">Blog</a>
               <a href="mailto:joshmermel@gmail.com">Email</a>
-              <a href="/resume.pdf">Resume</a>
             </nav>
           </header>
         </div>

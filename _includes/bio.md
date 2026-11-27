@@ -15,6 +15,8 @@ host [blog posts](/blog) on ideas I had and a handful of web tools and games I m
        - A web-based twisty puzzle.
      - [looping-dice](https://joshmermelstein.com/looping-dice/)
        - Web version of Looping Dice, a grid-based twisty puzzle game.
+     - [fifteen_knights](https://joshmermelstein.com/fifteen_knights/)
+       - Like a fifteen puzzle, except pieces jump like chess knights instead of sliding.
  - Logic Puzzles & Games
    - [Multiverse Star Battle](https://joshmermelstein.com/multiverse-star-battle)
      - A Star Battle variant where you solve two ambiguous boards to find the single shared solution.

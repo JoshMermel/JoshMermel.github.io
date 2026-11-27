@@ -1,6 +1,7 @@
 ---
 layout: post
 title: Corollaries in Siteswap
+math: true
 ---
 
 ## Lack of Intro

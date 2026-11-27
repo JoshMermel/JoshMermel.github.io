@@ -73,3 +73,6 @@ exclude:
     - LICENSE
     - README.md
     - CNAME
+    - "**/*.ipe"
+    - "**/*.tex"
+    - "**/*.log"
